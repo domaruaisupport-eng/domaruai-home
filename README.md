@@ -81,31 +81,27 @@ Select-String -Path *.html -Pattern 'class="ph"|\[Store link\]|\[GitHub user\]|\
 
 ## Publishing on GitHub Pages (free)
 
-1. On github.com, create a **public** repository named `domaru-site` (no README, no licence: this folder has what it
-   needs). Domaru's code repository stays private; only this site is public.
-2. In this folder:
+This folder is the public repository `domaruaisupport-eng/domaruai-home` (first pushed 6 December 2026). Domaru's code
+repository stays private; only this site is public.
+
+1. To publish a change, in this folder:
 
    ```powershell
-   git init -b main
-   git add .
-   git commit -m "Domaru homepage"
-   git remote add origin https://github.com/<your GitHub user>/domaru-site.git
-   git push -u origin main
+   git add -A
+   git commit -m "What changed"
+   git push
    ```
 
-3. On GitHub: the repository › **Settings › Pages** › Source: **Deploy from a branch**, Branch: **main**, folder
-   **/ (root)** › Save. After a minute or two the site is live.
-4. Tick **Enforce HTTPS** on the same page once it is offered.
+2. Once: on GitHub, the repository › **Settings › Pages** › Source: **Deploy from a branch**, Branch: **main**, folder
+   **/ (root)** › Save. After a minute or two the site is live; every push after that updates it.
+3. Tick **Enforce HTTPS** on the same page once it is offered.
 
 ### The addresses you get
 
-- Site: `https://<your GitHub user>.github.io/domaru-site/`
+- Site: `https://domaruaisupport-eng.github.io/domaruai-home/`
 - **Privacy policy (for Partner Center's "Privacy policy URL"):**
-  `https://<your GitHub user>.github.io/domaru-site/privacy.html`
-- Terms of use: `https://<your GitHub user>.github.io/domaru-site/terms.html`
-
-GitHub Pages lowercases the user name in the address. If you name the repository `<your GitHub user>.github.io`
-instead, the site sits at the root and the privacy URL is `https://<your GitHub user>.github.io/privacy.html`.
+  `https://domaruaisupport-eng.github.io/domaruai-home/privacy.html`
+- Terms of use: `https://domaruaisupport-eng.github.io/domaruai-home/terms.html`
 
 With a domain of your own (Settings › Pages › Custom domain, plus a DNS record at your registrar) it becomes
 `https://<your domain>/privacy.html`. Decide this before the Store listing goes public, so the privacy URL you give
