@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Domaru: an AI helper that lives on your computer</title>
+<meta name="description" content="Domaru chats, finds things on the web, reads your mail and books what you ask. It runs on your computer and asks before it changes anything. Free for now: in the Microsoft Store for Windows, and as a download for Linux.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Domaru home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M9.5 19.5 16 12l6.5 7.5" fill="none" style="stroke: var(--ridge)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      domaru
+    </a>
+    <nav aria-label="Main">
+      <a href="#download">Download</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- 1. What it is, and the two ways to get it -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>An AI helper that lives on your computer.</h1>
+        <p class="lead">Domaru chats with you, finds things on the web, reads your mail and books what you ask. It runs on your own computer, and it asks before it changes anything.</p>
+        <div class="actions">
+          <a class="btn primary" id="get-windows" href="#download-windows">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+            <span class="two">Get it for Windows<small>Free &middot; coming soon</small></span>
+          </a>
+          <a class="btn" id="get-linux" href="#download-linux">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 19h14"/></svg>
+            <span class="two">Download for Linux<small>Free &middot; coming soon</small></span>
+          </a>
+        </div>
+        <p class="note">Free for now, on Windows and on Linux. No subscription.</p>
+      </div>
+
+      <div class="shot" role="img" aria-label="Domaru shows exactly what it is about to do, a hotel booking for $318, and waits for Allow or Deny.">
+        <div class="shot-body">
+          <div class="shot-side" aria-hidden="true">
+            <div class="brand">
+              <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="12.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M9.5 19.5 16 12l6.5 7.5" fill="none" style="stroke: var(--ridge)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              domaru
+            </div>
+            <span class="new">+ New chat</span>
+            <span class="on">Chats</span>
+            <span>Bots &amp; goals</span>
+            <span>Skills &amp; tools</span>
+          </div>
+          <div class="shot-chat" aria-hidden="true">
+            <div class="bubble">Find a hotel near the lake in Chicago, Dec 11–13 for two, under $200 a night</div>
+            <div class="status"><i></i> Waiting for your OK <em>4 steps</em></div>
+            <div class="steps">Hotel picked: Harbor &amp; Pine · $318 for 2 nights. It's the cheapest of 6.</div>
+            <div class="card">
+              <div class="card-top">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20L12 3Z"/><path d="M12 10v4"/><path d="M12 17h.01"/></svg>
+                Needs your OK · leaves this computer
+              </div>
+              <div class="card-in">
+                <div class="h">Press "Reserve" on Harbor &amp; Pine</div>
+                <b>Queen room · Lake view</b>
+                <b>Dec 11–13 · 2 nights · 2 guests</b>
+                <b>$318 total</b>
+                <span class="m">Fully refundable before Dec 9</span>
+                <span class="w">This may book, buy or send. It can't be undone from here.</span>
+                <div class="card-btns"><span>Deny</span><span class="allow">Allow: press "Reserve" · $318</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Three things to know -->
+  <section class="points" aria-label="What Domaru does">
+    <div class="wrap">
+      <div>
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8"/><path d="M12 16v4"/></svg></div>
+        <h3>Runs on your computer</h3>
+        <p>Its AI works right here, even offline. For harder questions you can add an outside AI, only if you want to.</p>
+      </div>
+      <div>
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>Asks before it changes anything</h3>
+        <p>Moving a file, sending an email, booking a table: each is shown on a card and waits for your OK. You decide which kinds of steps are always allowed, asked or never allowed.</p>
+      </div>
+      <div>
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>Keeps going while you're away</h3>
+        <p>Give it a goal, like watching a price or a weekly tidy-up, or message it from your phone.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Get Domaru (coming soon). The full download section, with its placeholders, is kept outside the published
+       site in _later/get-domaru-full.html; put it back when the Store link and the Linux release exist. -->
+  <section class="band" id="download">
+    <div class="wrap">
+      <h2>Get Domaru</h2>
+      <p class="sub">Coming soon, for Windows and for Linux.</p>
+      <div class="choices">
+        <article class="choice" id="download-windows">
+          <header><h3>Windows</h3><span class="chip">Free</span></header>
+          <p class="for">Windows 11, 64-bit</p>
+          <p>Domaru is coming to the Microsoft Store. It will be free for now, with no subscription, and the Store will keep it up to date.</p>
+          <p class="small">The link to the Store goes here as soon as Domaru is there.</p>
+        </article>
+
+        <article class="choice" id="download-linux">
+          <header><h3>Linux</h3><span class="chip">Free</span></header>
+          <p class="for">Kubuntu 26.04 LTS or Debian 13 with KDE Plasma</p>
+          <p>Domaru for Linux will be a download from this page. It will be free for now, and your system's software updater will keep it up to date.</p>
+          <p class="small">The download link and how to check it go here when the first release is out.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Privacy, in short (from the privacy policy's own "In short") -->
+  <section class="privacy" id="privacy">
+    <div class="wrap">
+      <div>
+        <h2>Your privacy, in short</h2>
+        <p class="sub">The full policy lists every place data can go, what it receives and when.</p>
+      </div>
+      <div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span><b>Your chats, files and voice stay on your computer</b>, unless you choose a service that sends something elsewhere.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span><b>There's no Domaru account.</b> We run no server that receives what you do in Domaru.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span><b>No analytics, tracking or crash reports</b> are sent to us, from the app or from this website.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span><b>We don't sell personal information</b> or share it for advertising, and we train no AI on what you do.</span></li>
+        </ul>
+        <div class="more">
+          <a href="privacy.html">Read the privacy policy</a>
+          <a href="terms.html">Read the terms of use</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="./">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M9.5 19.5 16 12l6.5 7.5" fill="none" style="stroke: var(--ridge)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      domaru
+    </a>
+    <nav aria-label="Legal">
+      <a href="privacy.html">Privacy policy</a>
+      <a href="terms.html">Terms of use</a>
+      <a href="notices.html">Third-party notices</a>
+      <a href="notices.html#source">Source code</a>
+      <a href="mailto:domaruai.support@gmail.com">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  // A Linux visitor sees Linux as the main button. Nothing is stored or sent.
+  (function () {
+    var ua = navigator.userAgent || "";
+    if (/Linux/.test(ua) && !/Android/.test(ua)) {
+      var w = document.getElementById("get-windows"), l = document.getElementById("get-linux");
+      w.classList.remove("primary"); l.classList.add("primary");
+      l.parentNode.insertBefore(l, w);
+    }
+  })();
+</script>
+</body>
+</html>

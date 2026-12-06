@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Third-party notices and source code &middot; Domaru</title>
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Domaru home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M9.5 19.5 16 12l6.5 7.5" fill="none" style="stroke: var(--ridge)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      domaru
+    </a>
+    <nav aria-label="Main">
+      <a href="./#download">Download</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main class="legal" id="main">
+  <div class="wrap narrow">
+    <h1>Third-party notices</h1>
+    <p class="updated">From the notices that come with Domaru, 2 December 2026</p>
+
+    <div class="short">
+      <h2>In short</h2>
+      <ul>
+        <li>Domaru's own programs are not open source. They are built with open-source parts, which keep their own licences.</li>
+        <li>Each version of Domaru lists every part it carries, with each licence in full, in Settings › About Domaru. That list is the one that applies to the version you have.</li>
+        <li>Qt and KDE Kirigami are under the LGPL. You may replace them with your own build, and their source is offered below.</li>
+      </ul>
+    </div>
+
+    <ul class="toc" aria-label="Contents">
+      <li><a href="#source">Source code (Qt and KDE Kirigami)</a></li>
+      <li><a href="#windows">Domaru for Windows</a></li>
+      <li><a href="#linux">Domaru on Linux</a></li>
+      <li><a href="#both">On both systems</a></li>
+      <li><a href="#website">This website</a></li>
+    </ul>
+
+    <h2 id="source">Source code (Qt and KDE Kirigami)</h2>
+    <p>Domaru's windows are built with Qt and KDE Kirigami, under the GNU Lesser General Public License (LGPL). They are separate libraries in Domaru, and you may replace them with your own build.</p>
+    <table>
+      <thead><tr><th>Part</th><th>Licence</th><th>Source</th></tr></thead>
+      <tbody>
+        <tr><td data-th="Part">Qt 6.8.3<span class="host">Used unmodified</span></td><td data-th="Licence">LGPL-3.0-only</td><td data-th="Source"><a href="https://download.qt.io/archive/qt/6.8/6.8.3/submodules/">Qt's source archives</a></td></tr>
+        <tr><td data-th="Part">KDE Kirigami 6.13.0<span class="host">Built from KDE's source with one change so it compiles for Windows</span></td><td data-th="Licence">LGPL-2.0-or-later, LGPL-2.1-or-later, LGPL-3.0-only, MIT, BSD-2-Clause, BSD-3-Clause, CC0-1.0</td><td data-th="Source"><a href="https://download.kde.org/stable/frameworks/6.13/kirigami-6.13.0.tar.xz">KDE's source</a></td></tr>
+      </tbody>
+    </table>
+    <p><b>Download the exact source we used, with our change to Kirigami:</b> the link goes here with the first Windows release.</p>
+    <p>You can also ask for it: Yeonsung Kim sends the source of these libraries, with the change to Kirigami, on request for three years from the last release, at <a href="mailto:domaruai.support@gmail.com">domaruai.support@gmail.com</a>.</p>
+    <p>On Linux, Qt and Kirigami come from Debian, which publishes their source (see below).</p>
+
+    <h2 id="windows">Domaru for Windows</h2>
+    <table>
+      <thead><tr><th>Part</th><th>What it does</th><th>Licence</th></tr></thead>
+      <tbody>
+        <tr><td data-th="Part"><a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a></td><td data-th="What it does">Runs the AI model on your computer.</td><td data-th="Licence">MIT</td></tr>
+        <tr><td data-th="Part"><a href="https://github.com/ggml-org/whisper.cpp">whisper.cpp and ggml</a></td><td data-th="What it does">Turns your speech into text on your computer.</td><td data-th="Licence">MIT</td></tr>
+        <tr><td data-th="Part"><a href="https://github.com/leejet/stable-diffusion.cpp">stable-diffusion.cpp</a></td><td data-th="What it does">Makes pictures on your computer with the image model you chose.</td><td data-th="Licence">MIT</td></tr>
+        <tr><td data-th="Part"><a href="https://github.com/microsoft/onnxruntime">ONNX Runtime</a></td><td data-th="What it does">Runs the Security AI.</td><td data-th="Licence">MIT</td></tr>
+        <tr><td data-th="Part"><a href="https://github.com/KhronosGroup/Vulkan-Headers">Vulkan-Headers</a></td><td data-th="What it does">Lets the AI use the graphics processor.</td><td data-th="Licence">MIT</td></tr>
+        <tr><td data-th="Part"><a href="https://aka.ms/webview2">Microsoft Edge WebView2 loader</a></td><td data-th="What it does">Opens Windows' own WebView2 for Domaru's browser.</td><td data-th="Licence">BSD-3-Clause</td></tr>
+        <tr><td data-th="Part"><a href="https://llvm.org">LLVM libc++, libunwind and OpenMP runtime</a></td><td data-th="What it does">Basic libraries the programs are built with.</td><td data-th="Licence">Apache-2.0 WITH LLVM-exception</td></tr>
+        <tr><td data-th="Part"><a href="https://www.mingw-w64.org">MinGW-w64 runtime and winpthreads</a></td><td data-th="What it does">Basic libraries the programs are built with.</td><td data-th="Licence">ZPL-2.1 and MIT</td></tr>
+        <tr><td data-th="Part"><a href="https://www.qt.io">Qt</a> and <a href="https://develop.kde.org/frameworks/kirigami/">KDE Kirigami</a></td><td data-th="What it does">Domaru's windows. See <a href="#source">above</a>.</td><td data-th="Licence">LGPL and others</td></tr>
+      </tbody>
+    </table>
+
+    <h2 id="linux">Domaru on Linux</h2>
+    <p>On Linux, almost everything Domaru uses comes from Debian: Linux itself, KDE Plasma, Qt, llama.cpp, whisper.cpp, ONNX Runtime and the rest. Each package's licence is in <code>/usr/share/doc/&lt;package&gt;/copyright</code> on your computer, and Debian publishes their source at <a href="https://sources.debian.org">sources.debian.org</a>. Domaru adds these:</p>
+    <table>
+      <thead><tr><th>Part</th><th>What it does</th><th>Licence</th></tr></thead>
+      <tbody>
+        <tr><td data-th="Part"><a href="https://github.com/leejet/stable-diffusion.cpp">stable-diffusion.cpp</a></td><td data-th="What it does">Makes pictures on your computer with the image model you chose.</td><td data-th="Licence">MIT</td></tr>
+        <tr><td data-th="Part"><a href="https://github.com/KhronosGroup/Vulkan-Headers">Vulkan-Headers</a></td><td data-th="What it does">Lets it use the graphics processor.</td><td data-th="Licence">MIT</td></tr>
+      </tbody>
+    </table>
+
+    <h2 id="both">On both systems</h2>
+    <table>
+      <thead><tr><th>Part</th><th>What it is</th><th>Licence</th></tr></thead>
+      <tbody>
+        <tr><td data-th="Part"><a href="https://huggingface.co/jaredpalmer/kev-0.8b">Kev 0.8B</a>, on Qwen3.5-0.8B-Base</td><td data-th="What it is">The Security AI that comes with Domaru.</td><td data-th="Licence">Apache-2.0</td></tr>
+        <tr><td data-th="Part"><a href="https://github.com/ateliertriay/bricolage">Bricolage Grotesque</a></td><td data-th="What it is">A font.</td><td data-th="Licence">SIL Open Font License 1.1</td></tr>
+        <tr><td data-th="Part"><a href="https://github.com/IBM/plex">IBM Plex Sans and IBM Plex Mono</a></td><td data-th="What it is">Fonts.</td><td data-th="Licence">SIL Open Font License 1.1</td></tr>
+        <tr><td data-th="Part"><a href="https://feathericons.com">Feather icons</a></td><td data-th="What it is">Icons.</td><td data-th="Licence">MIT</td></tr>
+        <tr><td data-th="Part"><a href="https://github.com/uiuc-kang-lab/InjecAgent">InjecAgent test cases</a></td><td data-th="What it is">The Security AI's test cases are made from them.</td><td data-th="Licence">MIT</td></tr>
+        <tr><td data-th="Part">Rust libraries</td><td data-th="What it is">The building blocks of Domaru's own programs. Each is listed with its licence in About Domaru.</td><td data-th="Licence">Each its own (MIT, Apache-2.0, BSD and similar)</td></tr>
+      </tbody>
+    </table>
+
+    <h2 id="website">This website</h2>
+    <p>This website uses the fonts Bricolage Grotesque and IBM Plex Sans and Mono, served from the site itself, under the SIL Open Font License 1.1: <a href="fonts/OFL-BricolageGrotesque.txt">Bricolage Grotesque's licence</a>, <a href="fonts/OFL-IBMPlex.txt">IBM Plex's licence</a>.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="./">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M9.5 19.5 16 12l6.5 7.5" fill="none" style="stroke: var(--ridge)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      domaru
+    </a>
+    <nav aria-label="Legal">
+      <a href="privacy.html">Privacy policy</a>
+      <a href="terms.html">Terms of use</a>
+      <a href="notices.html" aria-current="page">Third-party notices</a>
+      <a href="notices.html#source">Source code</a>
+      <a href="mailto:domaruai.support@gmail.com">Contact</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

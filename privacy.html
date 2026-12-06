@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy &middot; Domaru</title>
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Domaru home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M9.5 19.5 16 12l6.5 7.5" fill="none" style="stroke: var(--ridge)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      domaru
+    </a>
+    <nav aria-label="Main">
+      <a href="./#download">Download</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main class="legal" id="main">
+  <div class="wrap narrow">
+    <!-- Made by tools/make-legal.ps1 from Domaru's own privacy policy text. Change that text, not this page. -->
+    <h1>Privacy policy</h1>
+    <p class="updated">Last updated 6 December 2026, and in effect from that day &middot; <a href="mailto:domaruai.support@gmail.com">Questions? Write to us</a></p>
+    <p>This policy covers Domaru on Linux (Domaru Debian Edition and the Domaru Host Kit), Domaru for Windows, and our website. Domaru is made by Yeonsung Kim ("we"). You can reach us at domaruai.support@gmail.com.</p>
+
+    <div class="short">
+      <h2>In short</h2>
+    <ul>
+      <li>Domaru runs on your computer. Your chats, projects, AI memory, files and voice stay on it, except where you choose a service that sends something elsewhere. Every such place is listed below, with what it receives and when.</li>
+      <li>We run no Domaru server that receives your chats, your files or anything else you do in Domaru. There is no Domaru account. Domaru sends us no analytics, no telemetry and no crash reports.</li>
+      <li>We receive something in two cases only, each described below: when you write to us, and as totals from the Microsoft Store and from GitHub, which hosts our website and downloads. When you visit the website or download from it, GitHub receives your IP address; we do not.</li>
+      <li>When you connect a service (an outside AI expert, your Google account, a messaging channel, your cloud folder, an outside tool server), that service receives what is listed for it, and its own privacy policy covers what it does with it.</li>
+      <li>We do not sell personal information, and we do not share it for advertising. Domaru shows no advertising, and we train no AI model on what you do in Domaru: we never receive it.</li>
+    </ul>
+    </div>
+
+    <ul class="toc" aria-label="Contents">
+      <li><a href="#what-domaru-keeps-on-this-computer">What Domaru keeps on this computer</a></li>
+      <li><a href="#where-data-can-go">Where data can go</a></li>
+      <li><a href="#our-website-downloads-and-updates">Our website, downloads and updates</a></li>
+      <li><a href="#when-you-write-to-us">When you write to us</a></li>
+      <li><a href="#deleting-your-data">Deleting your data</a></li>
+      <li><a href="#your-operating-system-and-its-store">Your operating system and its store</a></li>
+      <li><a href="#children">Children</a></li>
+      <li><a href="#your-rights-and-questions">Your rights and questions</a></li>
+      <li><a href="#changes">Changes</a></li>
+    </ul>
+
+    <h2 id="what-domaru-keeps-on-this-computer">What Domaru keeps on this computer</h2>
+    <ul>
+      <li><b>Your chats, projects, AI memory and settings</b>, in your own user folder (on Windows <code>%LOCALAPPDATA%\Domaru</code>; on Linux <code>~/.local/share/domaru</code>, <code>~/.local/state/domaru</code> and <code>~/.config/domaru</code>). You choose whether history and memory are kept and for how long in Settings › Chats &amp; memory. A kept chat keeps each answer as it was shown: its sections, the pages it read, what it sent where, and the choices it offered with the one you took, so the chat looks the same after a restart. Deleting the chat deletes them, and Cloud Sync sends an answer's words only.</li>
+      <li><b>What your agent knows about your files.</b> You choose this in Settings › Permissions. With "Map the shape, not the contents" Domaru keeps the names and dates of the files in your usual folders and a list of your apps. With "Choose the folders" it also keeps the text of the folders you ticked, so it can be searched on this computer. With "Nothing" it keeps neither.</li>
+      <li><b>Goals, bots, skills and things you made</b>: your goals and their reports, your bots with their notes and files, the skills you saved or added, and the tools and small apps your agent made for you.</li>
+      <li><b>The security ledger</b>: a record of what the agent asked to do, what you approved and what was refused. It stays on this computer for your own review in Security Center.</li>
+      <li><b>The credential vault</b>: the keys, sign-ins and app passwords you give Domaru, encrypted and readable only by Domaru's credential service. On Windows its key is sealed by the computer's TPM, where there is one, and by Windows. A key or password is never shown to the AI model.</li>
+      <li><b>The AI models</b>: the Security AI, which comes with Domaru, and the models you download, in a system folder shared by the people who use this computer.</li>
+      <li><b>Your voice</b>: what you say is turned into text on this computer and the recording is not kept. When the wake word is on, Domaru listens for it on this computer and keeps each phrase it hears in memory only until it has checked it; what it hears before the wake word is never saved or sent. Spoken replies are made on this computer. Domaru does not make a voiceprint and does not identify anyone by their voice.</li>
+      <li><b>Domaru's browser</b>: the sites you stay signed in to keep their sign-ins in the browser's own folder on this computer. Each bot has a browser of its own, and its sign-ins are kept apart from yours and from other bots'.</li>
+      <li><b>Pictures you make</b>: a picture is drawn on this computer and saved as a file where its card says (your Pictures folder unless you name another). The words you asked with stay in the chat.</li>
+      <li><b>Speed numbers.</b> Settings › Performance keeps timings as numbers only; nothing you asked is kept there.</li>
+      <li><b>Working logs</b>: Domaru's programs write logs of what they did and what went wrong (on Windows in <code>%LOCALAPPDATA%\Domaru\logs</code> and <code>%ProgramData%\Domaru\logs</code>; on Linux in the system journal). They can name what a request was about, such as a site. They stay on this computer, Domaru sends them nowhere, and Delete all does not remove them.</li>
+      <li><b>Other people's details.</b> The mail, messages, pages and files your agent reads for you may hold other people's names and details. Domaru treats them like everything else here: they stay on this computer as part of the chat that read them, and leave it only as the table below shows.</li>
+    </ul>
+    <h2 id="where-data-can-go">Where data can go</h2>
+    <p>Domaru itself contacts only these places, and only as shown. Security Center › Activity log lists what left this computer, under "Left this computer". Every connection also carries your IP address and the usual connection details.</p>
+    <p>"Each time you approve it" means a card asks first, at the moment it would happen. Some reading runs without a card, for example a search that sends only words from your own message, the kinds of reading you set to Auto or chose with "Ask before changes" in Settings › Permissions, and the places you let a goal read. Booking, buying, paying, and saving a draft or an event always ask. What is sent, and to whom, is the same with or without a card.</p>
+    <p>What goes to an outside AI expert is the question, cut down to what is needed, with the secrets Domaru finds taken out. When Domaru asks you first, the card shows that exact text. If you set outside experts to Automatic, it is sent without a card, and Security Center › Activity log lists it under "Outside experts". The expert's company then handles the text under its own terms, which decide how long it is kept and whether it is used to train its models. Check the choices your account there gives you.</p>
+    <table>
+      <thead><tr><th>Place</th><th>What for</th><th>What it receives</th><th>When</th></tr></thead>
+      <tbody>
+        <tr><td data-th="Place">Hugging Face<span class="host">huggingface.co, *.huggingface.co, *.hf.co</span></td><td data-th="What for">Downloads a model you choose, and lists models when you browse the catalogue.</td><td data-th="What it receives">Which model or search; your IP address and the usual connection details.</td><td data-th="When" class="when">Only when you ask</td></tr>
+        <tr><td data-th="Place">Ollama library<span class="host">registry.ollama.ai, *.r2.cloudflarestorage.com</span></td><td data-th="What for">Lists models when you browse the Ollama library, and downloads a model you choose.</td><td data-th="What it receives">Which model; your IP address and the usual connection details.</td><td data-th="When" class="when">Only when you ask</td></tr>
+        <tr><td data-th="Place">GitHub (skills)<span class="host">raw.githubusercontent.com</span></td><td data-th="What for">Downloads the text of a skill you choose to add.</td><td data-th="What it receives">Which file; your IP address and the usual connection details.</td><td data-th="When" class="when">Only when you ask</td></tr>
+        <tr><td data-th="Place">Ollama on this computer<span class="host">127.0.0.1</span></td><td data-th="What for">Lists the models a local Ollama already has.</td><td data-th="What it receives">Nothing leaves this computer.</td><td data-th="When" class="when">Never leaves this computer</td></tr>
+        <tr><td data-th="Place">Anthropic<span class="host">api.anthropic.com</span></td><td data-th="What for">Answers a question you or your settings send to an outside expert.</td><td data-th="What it receives">The minimized question you approved, and your API key.</td><td data-th="When" class="when">Only after you connect it</td></tr>
+        <tr><td data-th="Place">OpenAI<span class="host">api.openai.com</span></td><td data-th="What for">Answers a question you or your settings send to an outside expert.</td><td data-th="What it receives">The minimized question you approved, and your API key or ChatGPT sign-in.</td><td data-th="When" class="when">Only after you connect it</td></tr>
+        <tr><td data-th="Place">OpenAI sign-in<span class="host">auth.openai.com, chatgpt.com</span></td><td data-th="What for">Signs you in with ChatGPT in your browser, and opens your ChatGPT usage page, when you choose to.</td><td data-th="What it receives">The sign-in you complete there.</td><td data-th="When" class="when">Only when you ask</td></tr>
+        <tr><td data-th="Place">Mistral AI<span class="host">api.mistral.ai</span></td><td data-th="What for">Answers a question you or your settings send to an outside expert.</td><td data-th="What it receives">The minimized question you approved, and your API key.</td><td data-th="When" class="when">Only after you connect it</td></tr>
+        <tr><td data-th="Place">Google Gemini<span class="host">generativelanguage.googleapis.com</span></td><td data-th="What for">Answers a question you or your settings send to an outside expert.</td><td data-th="What it receives">The minimized question you approved, and your API key.</td><td data-th="When" class="when">Only after you connect it</td></tr>
+        <tr><td data-th="Place">OpenRouter<span class="host">openrouter.ai</span></td><td data-th="What for">Answers a question you or your settings send to an outside expert (OpenRouter passes it to a model).</td><td data-th="What it receives">The minimized question you approved, and your API key.</td><td data-th="When" class="when">Only after you connect it</td></tr>
+        <tr><td data-th="Place">Reflection AI (beta)<span class="host">api.reflection.ai</span></td><td data-th="What for">Answers a question you or your settings send to an outside expert.</td><td data-th="What it receives">The minimized question you approved, and your API key.</td><td data-th="When" class="when">Only after you connect it</td></tr>
+        <tr><td data-th="Place">Your own endpoint<span class="host">(the address you enter)</span></td><td data-th="What for">Answers expert questions on a server you run or chose.</td><td data-th="What it receives">The minimized question you approved, and the key you entered.</td><td data-th="When" class="when">Only after you connect it</td></tr>
+        <tr><td data-th="Place">Web pages you open<span class="host">(the site on the card)</span></td><td data-th="What for">Opens a page in your web browser when you approve it.</td><td data-th="What it receives">What any browser sends that site; Domaru adds nothing.</td><td data-th="When" class="when">Each time you approve it</td></tr>
+        <tr><td data-th="Place">DuckDuckGo<span class="host">html.duckduckgo.com, external-content.duckduckgo.com</span></td><td data-th="What for">Searches the web when you ask the agent to find something online (the results page loads its site icons through DuckDuckGo's own image address).</td><td data-th="What it receives">The search words shown on the card; your IP address and what any browser sends. No account.</td><td data-th="When" class="when">Each time you approve it</td></tr>
+        <tr><td data-th="Place">Google Search (only if you choose it)<span class="host">www.google.com, www.gstatic.com, ssl.gstatic.com, fonts.gstatic.com, encrypted-tbn0.gstatic.com</span></td><td data-th="What for">Searches the web instead of DuckDuckGo, when you choose Google in Settings › Browsers &amp; sites.</td><td data-th="What it receives">The search words shown on the card; your IP address and what any browser sends. Never signed in.</td><td data-th="When" class="when">Each time you approve it</td></tr>
+        <tr><td data-th="Place">Wikipedia search (only if you turn it on)<span class="host">en.wikipedia.org</span></td><td data-th="What for">Searches Wikipedia beside the web, when you turn it on in Settings › Browsers &amp; sites.</td><td data-th="What it receives">Your own search words, shown on the card; your IP address and what any browser sends. Not as you.</td><td data-th="When" class="when">Each time you approve it</td></tr>
+        <tr><td data-th="Place">Stack Overflow search (only if you turn it on)<span class="host">api.stackexchange.com</span></td><td data-th="What for">Searches Stack Overflow's questions beside the web, when you turn it on in Settings › Browsers &amp; sites.</td><td data-th="What it receives">Your own search words, shown on the card; your IP address and what any browser sends. Not as you.</td><td data-th="When" class="when">Each time you approve it</td></tr>
+        <tr><td data-th="Place">Reddit search as you (only if you turn it on)<span class="host">www.reddit.com</span></td><td data-th="What for">Searches Reddit's posts beside the web, signed in as you, when you turn it on in Settings › Browsers &amp; sites. It only reads.</td><td data-th="What it receives">Your own search words, shown on the card, with your Reddit sign-in; your IP address and what any browser sends.</td><td data-th="When" class="when">Each time you approve it</td></tr>
+        <tr><td data-th="Place">Hacker News search (only if you turn it on)<span class="host">hn.algolia.com</span></td><td data-th="What for">Searches Hacker News' stories beside the web (through its public search by Algolia), when you turn it on in Settings › Browsers &amp; sites.</td><td data-th="What it receives">Your own search words, shown on the card; your IP address and what any browser sends. Not as you.</td><td data-th="When" class="when">Each time you approve it</td></tr>
+        <tr><td data-th="Place">OpenStreetMap<span class="host">nominatim.openstreetmap.org</span></td><td data-th="What for">Finds places (restaurants, shops, opening hours) when you ask the agent.</td><td data-th="What it receives">The words and the place or area shown on the card, never your position; your IP address.</td><td data-th="When" class="when">Each time you approve it</td></tr>
+        <tr><td data-th="Place">Your Google account<span class="host">accounts.google.com, oauth2.googleapis.com, gmail.googleapis.com, www.googleapis.com</span></td><td data-th="What for">Reads your Gmail and Google Calendar, saves a draft or adds an event, when you approve it.</td><td data-th="What it receives">The search words, the message asked for, or the draft or event shown on the card, with your sign-in.</td><td data-th="When" class="when">Each time you approve it</td></tr>
+        <tr><td data-th="Place">Your Google account (Simple setup)<span class="host">imap.gmail.com, calendar.google.com</span></td><td data-th="What for">Reads your Gmail and your calendar's secret address, and saves a draft, when you approve it.</td><td data-th="What it receives">Your address and app password to Gmail's IMAP, the search words or the draft shown on the card; the calendar's secret address to Google.</td><td data-th="When" class="when">Each time you approve it</td></tr>
+        <tr><td data-th="Place">Open-Meteo<span class="host">geocoding-api.open-meteo.com, api.open-meteo.com</span></td><td data-th="What for">Finds the city you named and today's forecast for it, when a goal you turned on gives the weather.</td><td data-th="What it receives">The city name you entered when you turned the goal on; your IP address and what any browser sends.</td><td data-th="When" class="when">Only when you ask</td></tr>
+        <tr><td data-th="Place">Telegram (your bot)<span class="host">api.telegram.org</span></td><td data-th="What for">Brings your paired phone's messages to your agent and sends back its answers, goal summaries you chose and notices of cards waiting on this computer.</td><td data-th="What it receives">The agent's answers and those summaries and notices, with your bot's token; Telegram also sees your phone's messages.</td><td data-th="When" class="when">Only after you connect it</td></tr>
+        <tr><td data-th="Place">Your agent's mailbox (Gmail)<span class="host">imap.gmail.com, smtp.gmail.com</span></td><td data-th="What for">Brings the emails your paired addresses send the agent's mailbox to your agent and sends back its answers, goal summaries you chose and notices of cards waiting on this computer.</td><td data-th="What it receives">The agent's answers and those summaries and notices, from the agent's address with its app password; Google also sees the emails sent to it.</td><td data-th="When" class="when">Only after you connect it</td></tr>
+        <tr><td data-th="Place">WhatsApp (web client)<span class="host">web.whatsapp.com</span></td><td data-th="What for">Keeps WhatsApp Web signed in so your agent can read and answer your "Message yourself" chat, and send goal summaries you chose and notices of cards waiting on this computer there.</td><td data-th="What it receives">The agent's answers, those summaries and notices into your own chat; WhatsApp Web also loads its own pages and keeps its encrypted connection to your phone.</td><td data-th="When" class="when">Only after you connect it</td></tr>
+        <tr><td data-th="Place">Your cloud folder (Personal Cloud Sync)<span class="host">(the folder address you enter)</span></td><td data-th="What for">Keeps your projects and AI memory the same on your computers, when you turn sync on.</td><td data-th="What it receives">Encrypted copies of the categories you ticked, with your user name and app password; your cloud sees only sealed files, their sizes and when they change.</td><td data-th="When" class="when">Only after you connect it</td></tr>
+        <tr><td data-th="Place">Outside tool servers you add<span class="host">(the server address you enter)</span></td><td data-th="What for">Lists a server's tools when you add it in Settings › Outside tools, and runs one of them when you approve it.</td><td data-th="What it receives">The values the card shows for that tool, and the token if the server gave you one.</td><td data-th="When" class="when">Each time you approve it</td></tr>
+      </tbody>
+    </table>
+    <h2 id="our-website-downloads-and-updates">Our website, downloads and updates</h2>
+    <ul>
+      <li><b>The website.</b> Our website is hosted for us by GitHub (GitHub, Inc., in the United States), and the files you download from it come from GitHub too. When you open a page or download a file, GitHub receives your IP address, the page or file you asked for, the time, and what your browser says about itself. GitHub keeps these logs under its own privacy statement. We do not receive them: GitHub shows us only totals, such as how many times a file was downloaded. Our pages set no cookies, use no analytics and load nothing from any other company. The site does not follow you across other sites and lets nobody else do so, so there is nothing for a "Do Not Track" or "Global Privacy Control" signal from your browser to switch off.</li>
+      <li><b>Linux updates.</b> Domaru's Linux packages come from our package address, which is at GitHub too. Your system's software updater contacts it when it looks for updates, as it does for your distribution's own packages. That carries the same connection details and the names of the packages it fetches, and nothing from inside Domaru.</li>
+      <li><b>Windows.</b> Domaru for Windows is downloaded and updated by the Microsoft Store, not from our website.</li>
+    </ul>
+    <h2 id="when-you-write-to-us">When you write to us</h2>
+    <p>If you email us, we receive your address and what you choose to send, such as a description of a problem or a speed report you saved in Settings › Performance. We use it to answer you and to fix Domaru, keep it for one year, and pass it to nobody except the company that carries our email, Google (Gmail). Please never send us a password, a key or your recovery key: we do not need them. Please also leave out health details and other sensitive details, about you or anyone else.</p>
+    <h2 id="deleting-your-data">Deleting your data</h2>
+    <ul>
+      <li>Settings › Chats &amp; memory › "Delete everything…" (Delete all) removes your chats, notes, projects, the sign-ins kept in Domaru's browser, the file index, kept apps, your preferences and caches. The models, your connected outside experts and the security ledger are kept; remove models and disconnect experts in Settings › AI models. Sign out of one site Domaru's browser keeps you signed in to in Settings › Browsers &amp; sites; that deletes what it kept.</li>
+      <li>Delete all also takes this computer out of Personal Cloud Sync. The encrypted copy in your cloud folder stays there, for your other computers, until you delete it in your cloud.</li>
+      <li>On Windows, removing the app removes its programs. The system folder <code>%ProgramData%\Domaru</code> (models, ledger and vault) stays until you remove that folder yourself; Delete all does not empty it.</li>
+      <li>What a connected service already holds (an outside AI expert, Google, Telegram, WhatsApp) is deleted with that service, not from Domaru.</li>
+      <li>We cannot delete anything on your computer for you: we hold none of it. The only thing we do hold is your emails to us. To have them deleted, write to domaruai.support@gmail.com.</li>
+    </ul>
+    <h2 id="your-operating-system-and-its-store">Your operating system and its store</h2>
+    <p>These are not part of Domaru, and their own privacy statements apply.</p>
+    <ul>
+      <li><b>Windows.</b> The Microsoft Store handles buying, downloading and updating Domaru. Domaru's browser uses Microsoft Edge WebView2, which is part of Windows. When it starts and while it shows pages, WebView2 contacts Microsoft (for example config.edge.skype.com, edge.microsoft.com and data-edge.smartscreen.microsoft.com) for its own settings, updates and security checks: Microsoft Defender SmartScreen may check the address of a page it opens. This follows your Windows settings. Windows may send Microsoft diagnostic data, including reports when a program stops working, according to your Windows diagnostic data settings; Microsoft may show us totals of Domaru's installs and of such reports through its Partner Center. Spoken replies use the voices installed in Windows.</li>
+      <li><b>Linux.</b> Your distribution's own software updates come from Debian (or your distribution) when you run them. Domaru's packages come from our package address, as described above.</li>
+    </ul>
+    <h2 id="children">Children</h2>
+    <p>Domaru is not directed to children under 13, and its terms of use ask that you are an adult. We receive no personal data through Domaru, so we hold none about children either.</p>
+    <h2 id="your-rights-and-questions">Your rights and questions</h2>
+    <p>Because the data stays on your computer or goes only to services you chose, you can see and delete it yourself, and requests about what a connected service holds go to that service. Purchase records are Microsoft's.</p>
+    <p>For what we hold ourselves (your emails to us), you can ask us for a copy, for a correction or for deletion, and you can object to our use of it. We use it because we need it to answer you. We are in the United States, and Google keeps our mailbox, in the United States or in another country where Google works. Requests about the website's visitor logs go to GitHub, which keeps them. If you think we handle your data wrongly, you can complain to the data protection authority where you live. For any question about this policy, write to domaruai.support@gmail.com.</p>
+    <p><b>If you live in the United States.</b> State privacy laws such as California's apply to businesses larger than ours. We answer the requests above all the same, wherever you live. We do not "sell" or "share" personal information as those laws use the words.</p>
+    <h2 id="changes">Changes</h2>
+    <p>A new version of Domaru may come with a new version of this policy. The one in Settings › About Domaru is the one that applies to the version you have. When the policy changes, the new one carries its new date.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="./">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M9.5 19.5 16 12l6.5 7.5" fill="none" style="stroke: var(--ridge)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      domaru
+    </a>
+    <nav aria-label="Legal">
+      <a href="privacy.html">Privacy policy</a>
+      <a href="terms.html">Terms of use</a>
+      <a href="notices.html">Third-party notices</a>
+      <a href="notices.html#source">Source code</a>
+      <a href="mailto:domaruai.support@gmail.com">Contact</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
