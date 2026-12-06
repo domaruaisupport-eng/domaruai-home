@@ -22,6 +22,8 @@ $site = Split-Path -Parent $PSScriptRoot
 
 function ConvertTo-Inline([string]$s) {
   $s = $s.Replace('&', '&amp;').Replace('<', '&lt;').Replace('>', '&gt;')
+  # A bare Markdown link, <https://example.org/>, becomes a link showing its own address (as the app's reader does).
+  $s = [regex]::Replace($s, '&lt;(https?://[^\s&]+(?:&amp;[^\s&]+)*)&gt;', '<a href="$1">$1</a>')
   $s = [regex]::Replace($s, '`([^`]+)`', '<code>$1</code>')
   $s = [regex]::Replace($s, '\*\*([^*]+)\*\*', '<b>$1</b>')
   $s = [regex]::Replace($s, '\[([^\]]+)\]', '<span class="ph">[$1]</span>')
