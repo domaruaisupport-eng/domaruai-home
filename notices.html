@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Third-party notices and source code &middot; Domaru</title>
+<title>Third-party notices &middot; Domaru</title>
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="site.css">
@@ -35,19 +35,19 @@
       <ul>
         <li>Domaru's own programs are not open source. They are built with open-source parts, which keep their own licences.</li>
         <li>Each version of Domaru lists every part it carries, with each licence in full, in Settings › About Domaru. That list is the one that applies to the version you have.</li>
-        <li>Qt and KDE Kirigami are under the LGPL. You may replace them with your own build, and their source is offered below.</li>
+        <li>Qt and KDE Kirigami are under the LGPL. You may replace them with your own build, and their source (not Domaru's) is on the <a href="qt-kirigami-source.html">Qt &amp; Kirigami source</a> page.</li>
       </ul>
     </div>
 
     <ul class="toc" aria-label="Contents">
-      <li><a href="#source">Source code (Qt and KDE Kirigami)</a></li>
+      <li><a href="#lgpl">Qt and KDE Kirigami (LGPL)</a></li>
       <li><a href="#windows">Domaru for Windows</a></li>
       <li><a href="#linux">Domaru on Linux</a></li>
       <li><a href="#both">On both systems</a></li>
       <li><a href="#website">This website</a></li>
     </ul>
 
-    <h2 id="source">Source code (Qt and KDE Kirigami)</h2>
+    <h2 id="lgpl">Qt and KDE Kirigami (LGPL)</h2>
     <p>Domaru's windows are built with Qt and KDE Kirigami, under the GNU Lesser General Public License (LGPL). They are separate libraries in Domaru, and you may replace them with your own build.</p>
     <table>
       <thead><tr><th>Part</th><th>Licence</th><th>Source</th></tr></thead>
@@ -56,7 +56,7 @@
         <tr><td data-th="Part">KDE Kirigami 6.13.0<span class="host">Built from KDE's source with one change so it compiles for Windows</span></td><td data-th="Licence">LGPL-2.0-or-later, LGPL-2.1-or-later, LGPL-3.0-only, MIT, BSD-2-Clause, BSD-3-Clause, CC0-1.0</td><td data-th="Source"><a href="https://download.kde.org/stable/frameworks/6.13/kirigami-6.13.0.tar.xz">KDE's source</a></td></tr>
       </tbody>
     </table>
-    <p><b>Download the exact source we used, with our change to Kirigami:</b> the link goes here with the first Windows release.</p>
+    <p><b>Download the exact source of these two libraries, with our change to Kirigami:</b> <a href="qt-kirigami-source.html">Qt and KDE Kirigami source code</a>. That page holds Qt's and KDE's code, not Domaru's: Domaru's own programs are not open source.</p>
     <p>You can also ask for it: Yeonsung Kim sends the source of these libraries, with the change to Kirigami, on request for three years from the last release, at <a href="mailto:domaruai.support@gmail.com">domaruai.support@gmail.com</a>.</p>
     <p>On Linux, Qt and Kirigami come from Debian, which publishes their source (see below).</p>
 
@@ -72,7 +72,7 @@
         <tr><td data-th="Part"><a href="https://aka.ms/webview2">Microsoft Edge WebView2 loader</a></td><td data-th="What it does">Opens Windows' own WebView2 for Domaru's browser.</td><td data-th="Licence">BSD-3-Clause</td></tr>
         <tr><td data-th="Part"><a href="https://llvm.org">LLVM libc++, libunwind and OpenMP runtime</a></td><td data-th="What it does">Basic libraries the programs are built with.</td><td data-th="Licence">Apache-2.0 WITH LLVM-exception</td></tr>
         <tr><td data-th="Part"><a href="https://www.mingw-w64.org">MinGW-w64 runtime and winpthreads</a></td><td data-th="What it does">Basic libraries the programs are built with.</td><td data-th="Licence">ZPL-2.1 and MIT</td></tr>
-        <tr><td data-th="Part"><a href="https://www.qt.io">Qt</a> and <a href="https://develop.kde.org/frameworks/kirigami/">KDE Kirigami</a></td><td data-th="What it does">Domaru's windows. See <a href="#source">above</a>.</td><td data-th="Licence">LGPL and others</td></tr>
+        <tr><td data-th="Part"><a href="https://www.qt.io">Qt</a> and <a href="https://develop.kde.org/frameworks/kirigami/">KDE Kirigami</a></td><td data-th="What it does">Domaru's windows. See <a href="#lgpl">above</a>.</td><td data-th="Licence">LGPL and others</td></tr>
       </tbody>
     </table>
 
@@ -114,7 +114,7 @@
       <a href="privacy.html">Privacy policy</a>
       <a href="terms.html">Terms of use</a>
       <a href="notices.html" aria-current="page">Third-party notices</a>
-      <a href="notices.html#source">Source code</a>
+      <a href="qt-kirigami-source.html">Qt &amp; Kirigami source</a>
       <a href="mailto:domaruai.support@gmail.com">Contact</a>
     </nav>
   </div>

@@ -234,3 +234,4 @@ a:focus-visible, summary:focus-visible, .btn:focus-visible { outline: 3px solid 
 /* Notices page */
 .legal td a { color: var(--teal-text); }
 @media (max-width: 900px) { .more-linux { grid-template-columns: minmax(0, 1fr); } }
+.legal code.sum { word-break: break-all; font-size: 12px; }

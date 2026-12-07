@@ -10,13 +10,14 @@ visitor; it stores and sends nothing.
 | `index.html` | The one page: what Domaru is, three points, Get Domaru (Windows and Linux), your privacy in short |
 | `privacy.html` | Privacy policy, made from `docs/legal/privacy-policy-draft.md` (the file keeps that name) |
 | `terms.html` | Terms of use, made from `docs/legal/terms-of-use-draft.md` (the file keeps that name) |
-| `notices.html` | Third-party notices and the LGPL source offer (footer: "Third-party notices", "Source code") |
+| `notices.html` | Third-party notices and the LGPL source offer (footer: "Third-party notices") |
+| `qt-kirigami-source.html`, `qt-kirigami-source/` | "Qt & Kirigami source" (footer): the exact Qt 6.8.3 and KDE Kirigami 6.13.0 source Domaru for Windows ships, the Kirigami patch and the script that remakes it, and `SHA256SUMS`, as the LGPL asks. Not Domaru's own code. When the Windows package changes its Qt or Kirigami, replace these files, their checksums and sizes on the page |
 | `site.css` | Design's look (the app's own colours, light and dark), plus a few rules at the end for this site |
 | `fonts/` | Bricolage Grotesque, IBM Plex Sans and Mono, with their OFL licence texts (the licence asks for them) |
 | `favicon.svg`, `.nojekyll` | The tab icon; `.nojekyll` tells GitHub Pages to serve the files as they are |
 | `tools/make-legal.ps1` | Remakes `privacy.html` and `terms.html` from those two files |
 
-About 1.2 MB in all, nearly all of it the three fonts.
+About 94 MB in all: 93 MB of Qt and Kirigami source in `qt-kirigami-source/`, most of the rest the three fonts.
 
 ## The legal pages follow the app's texts
 

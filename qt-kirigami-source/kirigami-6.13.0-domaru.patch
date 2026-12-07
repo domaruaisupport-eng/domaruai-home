@@ -1,0 +1,29 @@
+--- a/src/platform/platformtheme.h
++++ b/src/platform/platformtheme.h
+@@ -436,7 +436,7 @@
+ // of these events.
+ 
+ template<typename T>
+-class KIRIGAMIPLATFORM_EXPORT PropertyChangedEvent : public QEvent
++class PropertyChangedEvent : public QEvent
+ {
+ public:
+     PropertyChangedEvent(PlatformTheme *theme, const T &previous, const T &current)
+@@ -459,6 +459,17 @@
+ using ColorGroupChangedEvent = PropertyChangedEvent<PlatformTheme::ColorGroup>;
+ using ColorChangedEvent = PropertyChangedEvent<QColor>;
+ using FontChangedEvent = PropertyChangedEvent<QFont>;
++// Domaru lab patch (MinGW clang): the specializations platformtheme.cpp defines, declared before any use.
++template<>
++KIRIGAMIPLATFORM_EXPORT QEvent::Type DataChangedEvent::type;
++template<>
++KIRIGAMIPLATFORM_EXPORT QEvent::Type ColorSetChangedEvent::type;
++template<>
++KIRIGAMIPLATFORM_EXPORT QEvent::Type ColorGroupChangedEvent::type;
++template<>
++KIRIGAMIPLATFORM_EXPORT QEvent::Type ColorChangedEvent::type;
++template<>
++KIRIGAMIPLATFORM_EXPORT QEvent::Type FontChangedEvent::type;
+ 
+ }
+ 
